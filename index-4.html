@@ -1,0 +1,303 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NASA Explorer | Space Gallery</title>
+
+    <meta name="description" content="Explore a gallery of educational space topics, from stellar nurseries and galaxies to comets and auroras.">
+    <meta name="theme-color" content="#050816">
+
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="./images/NASA.png" type="image/x-icon">
+</head>
+
+<body id="top">
+
+<a class="skip-link" href="#main-content">Skip to content</a>
+
+<header class="subpage-header">
+
+    <a class="back-link" href="index.html">
+        ← Back to NASA Explorer
+    </a>
+
+</header>
+
+
+<!-- Gallery Lightbox -->
+<div class="gallery-lightbox" id="gallery-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Image gallery">
+
+    <button
+        class="lightbox-close"
+        id="lightbox-close"
+        type="button"
+        aria-label="Close image"
+    >
+        &times;
+    </button>
+
+    <button
+        class="lightbox-arrow lightbox-prev"
+        id="lightbox-prev"
+        type="button"
+        aria-label="Previous image"
+    >
+        &#10094;
+    </button>
+
+    <div class="lightbox-content">
+        <img id="lightbox-image" src="" alt="">
+        <p id="lightbox-caption"></p>
+    </div>
+
+    <button
+        class="lightbox-arrow lightbox-next"
+        id="lightbox-next"
+        type="button"
+        aria-label="Next image"
+    >
+        &#10095;
+    </button>
+
+</div>
+
+<main class="page-main" id="main-content">
+
+    <h1 class="page-title">
+        Space <span>Gallery</span>
+    </h1>
+
+    <p class="page-intro">
+        Explore fascinating objects, events, and discoveries
+        from across the universe.
+    </p>
+
+
+    <div class="gallery-grid">
+
+
+        <!-- Gallery 1 -->
+
+        <article class="gallery-card">
+
+            <img
+                src="./images/Stellar.jfif"
+                alt="A nebula where new stars are forming"
+                loading="lazy"
+            >
+
+            <h2>Stellar Nurseries</h2>
+
+            <p>
+                Nebulae where new stars are born in vibrant cosmic clouds.
+            </p>
+
+        </article>
+
+
+        <!-- Gallery 2 -->
+
+        <article class="gallery-card">
+
+            <img
+                src="./images/Deep space.jfif"
+                alt="Distant galaxies in deep space"
+                loading="lazy"
+            >
+
+            <h2>Deep Space Galaxies</h2>
+
+            <p>
+                Distant island universes containing billions of stars
+                and cosmic mysteries.
+            </p>
+
+        </article>
+
+
+        <!-- Gallery 3 -->
+
+        <article class="gallery-card">
+
+            <img
+                src="./images/Solar system.jfif"
+                alt="The planets and objects of the Solar System"
+                loading="lazy"
+            >
+
+            <h2>The Solar System</h2>
+
+            <p>
+                Our cosmic neighborhood featuring planets, moons,
+                and asteroids.
+            </p>
+
+        </article>
+
+
+        <!-- Gallery 4 -->
+
+        <article class="gallery-card">
+
+            <img
+                src="./images/Black Holes.jfif"
+                alt="A supermassive black hole concept"
+                loading="lazy"
+            >
+
+            <h2>Supermassive Black Holes</h2>
+
+            <p>
+                Mysterious regions of space where gravity is inescapable.
+            </p>
+
+        </article>
+
+
+        <!-- Gallery 5 -->
+
+        <article class="gallery-card">
+
+            <img
+                src="./images/Comets.jfif"
+                alt="Comets and asteroids in space"
+                loading="lazy"
+            >
+
+            <h2>Comets and Asteroids</h2>
+
+            <p>
+                Icy wanderers and rocky remnants from the early solar system.
+            </p>
+
+        </article>
+
+
+        <!-- Gallery 6 -->
+
+        <article class="gallery-card">
+
+            <img
+                src="./images/Aurora.jfif"
+                alt="Aurora lights in a planet’s atmosphere"
+                loading="lazy"
+            >
+
+            <h2>Aurora Displays</h2>
+
+            <p>
+                Breathtaking light shows painted by solar winds
+                in planetary atmospheres.
+            </p>
+
+        </article>
+
+
+        <!-- Gallery 7 -->
+
+        <article class="gallery-card">
+
+            <img
+                src="./images/Dark Matter.jfif"
+                alt="An illustration of dark matter in the universe"
+                loading="lazy"
+            >
+
+            <h2>Dark Matter</h2>
+
+            <p>
+                The invisible substance that helps explain
+                the structure of galaxies.
+            </p>
+
+        </article>
+
+
+        <!-- Gallery 8 -->
+
+        <article class="gallery-card">
+
+            <img
+                src="./images/Space Tech.jfif"
+                alt="Space exploration technology and spacecraft"
+                loading="lazy"
+            >
+
+            <h2>Space Exploration Tech</h2>
+
+            <p>
+                Advanced telescopes and rovers exploring the unknown.
+            </p>
+
+        </article>
+
+
+        <!-- Gallery 9 -->
+
+        <article class="gallery-card">
+
+            <img
+                src="./images/Cosmic.jfif"
+                alt="A cosmic collision between astronomical objects"
+                loading="lazy"
+            >
+
+            <h2>Cosmic Collisions</h2>
+
+            <p>
+                Spectacular galactic mergers and planetary impact craters.
+            </p>
+
+        </article>
+
+
+        <!-- Gallery 10 -->
+
+        <article class="gallery-card">
+
+            <img
+                src="./images/White Holes.jfif"
+                alt="An illustration of a theoretical white hole"
+                loading="lazy"
+            >
+
+            <h2>White Holes</h2>
+
+            <p>
+                Theoretical cosmic regions where matter and light
+                can only escape, never enter.
+            </p>
+
+        </article>
+
+
+    </div>
+
+
+    <div class="page-actions">
+
+        <a class="page-back-btn" href="index.html">
+            Back to Home
+        </a>
+
+    </div>
+
+</main>
+
+
+<footer class="page-footer">
+
+    <p>
+        NASA Explorer is an independent educational project
+        and is not affiliated with or endorsed by NASA.
+    </p>
+
+</footer>
+
+
+    <script src="./script.js"></script>
+</body>
+</html>
